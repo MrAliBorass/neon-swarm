@@ -8,3 +8,4 @@
 - 2025-06-01: fix nonce handling in mint
 - 2025-06-01: fix royalty calculation
 - 2025-06-02: add CI workflow
+- 2025-06-02: add collection config
