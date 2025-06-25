@@ -11,3 +11,4 @@
 - 2025-06-02: add collection config
 - 2025-06-07: update contract compiler
 - 2025-06-25: add collection config
+- 2025-06-25: update README with setup instructions
